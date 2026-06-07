@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Camada_1" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1255.2 898.9">
+  <!-- Generator: Adobe Illustrator 29.3.1, SVG Export Plug-In . SVG Version: 2.1.0 Build 151)  -->
+  <defs>
+    <style>
+      .st0 {
+        mask: url(#mask);
+      }
+
+      .st1 {
+        fill: none;
+      }
+
+      .st2 {
+        isolation: isolate;
+      }
+
+      .st3 {
+        fill: url(#Gradiente_sem_nome_40);
+      }
+
+      .st4 {
+        filter: url(#luminosity-invert);
+      }
+
+      .st5 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <filter id="luminosity-invert" x="-184.5" y="-123.7" width="1620.7" height="1079.8" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <linearGradient id="Gradiente_sem_nome_40" data-name="Gradiente sem nome 40" x1="625.8" y1="815.7" x2="625.8" y2="-23.1" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="0" stop-color="#c4c4c4"/>
+      <stop offset=".1" stop-color="#909090"/>
+      <stop offset=".2" stop-color="#646464"/>
+      <stop offset=".2" stop-color="#404040"/>
+      <stop offset=".3" stop-color="#242424"/>
+      <stop offset=".3" stop-color="#101010"/>
+      <stop offset=".4" stop-color="#040404"/>
+      <stop offset=".4" stop-color="#010101"/>
+      <stop offset=".6" stop-color="#000"/>
+    </linearGradient>
+    <mask id="mask" x="-184.5" y="-123.7" width="1620.7" height="1079.8" maskUnits="userSpaceOnUse">
+      <g class="st4">
+        <rect class="st3" x="-3.7" y="-3.2" width="1259" height="838.8"/>
+      </g>
+    </mask>
+    <clipPath id="clippath">
+      <rect class="st1" x="-184.5" y="-123.7" width="1620.7" height="1079.8"/>
+    </clipPath>
+  </defs>
+  <g class="st0">
+    <g class="st5">
+      <image class="st2" width="6000" height="4000" transform="translate(-3.7 -3.2) scale(.2)" xlink:href="back_mar-1.png"/>
+    </g>
+  </g>
+</svg>
